@@ -1,0 +1,27 @@
+name: carwin
+description: CARWIN - Application mobile de consultation des horaires de bus.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2          # stockage local (profil, session, rappels)
+  flutter_local_notifications: ^17.2.4 # notifications locales
+  timezone: ^0.9.4                     # programmation à une heure précise
+  url_launcher: ^6.3.1                 # ouverture de Google Maps
+  share_plus: ^10.1.4                  # partage d'un horaire
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
